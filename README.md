@@ -88,6 +88,12 @@ domains:        .com .net .org .co .io + free SSL           from $6.99/yr
 
 ---
 
+<p align="center">
+  <img src="./y3kh-isolation.svg" alt="How an order becomes an isolated machine — ORDER → PANELICA → PROXMOX → ISOLATION" width="100%">
+</p>
+
+---
+
 ### `> cat active_focus.yml`
 
 ```yaml

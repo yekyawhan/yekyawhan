@@ -1,0 +1,58 @@
+<svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="dbg" x1="0" y1="0" x2="1200" y2="420">
+    <stop stop-color="#0D1117"/><stop offset="0.5" stop-color="#0a0f1a"/><stop offset="1" stop-color="#0D1117"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1200" y2="0">
+    <stop stop-color="#00E5FF" stop-opacity="0"/><stop offset="0.25" stop-color="#00E5FF" stop-opacity="0.45"/>
+    <stop offset="0.75" stop-color="#7C3AED" stop-opacity="0.45"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="dgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0 L0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.5" opacity="0.5"/>
+  </pattern>
+</defs>
+
+<rect width="1200" height="420" rx="14" fill="url(#dbg)"/>
+<rect width="1200" height="420" rx="14" fill="url(#dgrid)"/>
+<rect x="0.75" y="0.75" width="1198.5" height="418.5" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+<text x="60" y="62" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">How an order becomes an isolated machine</text>
+<text x="60" y="86" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#7C8DA6">Zero touch — from checkout to a booting, network-isolated VM</text>
+
+<line x1="60" y1="98" x2="1140" y2="98" stroke="url(#rule)" stroke-width="1"/>
+
+  <rect x="60" y="104" width="240" height="114" rx="10" fill="#0f172a" fill-opacity="0.9" stroke="#00E5FF" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="60" y="104" width="3" height="114" rx="1.5" fill="#00E5FF" opacity="0.75"/>
+  <text x="78" y="138" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#00E5FF" opacity="0.85" letter-spacing="2">01</text>
+  <text x="78" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">ORDER</text>
+  <text x="78" y="203" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">plan + payment</text>
+  <path d="M308 161.0 H332" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <path d="M326 156.0 L334 161.0 L326 166.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="340" y="104" width="240" height="114" rx="10" fill="#0f172a" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="340" y="104" width="3" height="114" rx="1.5" fill="#38BDF8" opacity="0.75"/>
+  <text x="358" y="138" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#38BDF8" opacity="0.85" letter-spacing="2">02</text>
+  <text x="358" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">PANELICA</text>
+  <text x="358" y="203" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">provisioning API</text>
+  <path d="M588 161.0 H612" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <path d="M606 156.0 L614 161.0 L606 166.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="620" y="104" width="240" height="114" rx="10" fill="#0f172a" fill-opacity="0.9" stroke="#A78BFA" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="620" y="104" width="3" height="114" rx="1.5" fill="#A78BFA" opacity="0.75"/>
+  <text x="638" y="138" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#A78BFA" opacity="0.85" letter-spacing="2">03</text>
+  <text x="638" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">PROXMOX</text>
+  <text x="638" y="203" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">clone + boot</text>
+  <path d="M868 161.0 H892" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
+  <path d="M886 156.0 L894 161.0 L886 166.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="900" y="104" width="240" height="114" rx="10" fill="#0f172a" fill-opacity="0.9" stroke="#22C55E" stroke-opacity="0.42" stroke-width="1.2"/>
+  <rect x="900" y="104" width="3" height="114" rx="1.5" fill="#22C55E" opacity="0.75"/>
+  <text x="918" y="138" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#22C55E" opacity="0.85" letter-spacing="2">04</text>
+  <text x="918" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">ISOLATION</text>
+  <text x="918" y="203" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">own VLAN + /29</text>
+
+<rect x="60" y="252" width="1080" height="96" rx="10" fill="#0b1220" stroke="#1e293b" stroke-width="1.2"/>
+<circle cx="88" cy="284" r="5" fill="#22C55E" opacity="0.9"/>
+<text x="104" y="291" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#E6EDF6">Customers cannot reach each other</text>
+<text x="104" y="324" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">Every service gets its own VLAN (1000 + id) and its own /29 subnet — nftables drops tenant → tenant at the kernel.</text>
+
+<text x="60" y="388" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5B6B82" letter-spacing="1.5">PANELICA  ·  PROXMOX VE  ·  SDN VXLAN  ·  NFTABLES</text>
+<text x="1140" y="388" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5B6B82" letter-spacing="1.5">Y3KH CLOUD</text>
+</svg>
