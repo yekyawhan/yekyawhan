@@ -52,35 +52,45 @@ infrastructure:
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="50%" valign="top">
 
-**🤖 [Laypyay AI](https://github.com/yekyawhan)**
-<sub>Autonomous AI platform for infrastructure management,
-workflow orchestration, and intelligent automation.</sub>
-<br/><sub>`Python` `AI Agents` `Automation`</sub>
+**⚙️ [y3kh-home-lab](https://github.com/yekyawhan/y3kh-home-lab)**
+<sub>Proxmox + Docker homelab build — cluster, storage and
+service stack as code.</sub>
+<br/><sub>`Shell` `Proxmox` `Docker`</sub>
 
-**🔐 [USB Guardian](https://github.com/yekyawhan)**
-<sub>Windows endpoint security for monitoring and controlling
-removable devices through automated policy enforcement.</sub>
-<br/><sub>`PowerShell` `Endpoint Security`</sub>
+**🖥️ [zshell](https://github.com/yekyawhan/zshell)**
+<sub>Catppuccin Mocha zsh + terminal + desktop setup for
+Ubuntu 24.04 / Linux Mint.</sub>
+<br/><sub>`Shell` `Zsh` `Linux`</sub>
+
+**🌐 [omni-proxy](https://github.com/yekyawhan/omni-proxy)**
+<sub>Authenticated cloud proxy provisioner for OmniRouter.</sub>
+<br/><sub>`Shell` `Proxy` `Automation`</sub>
 
   </td>
-  <td width="50%">
+  <td width="50%" valign="top">
 
-**🛡️ [Defender Guard AR](https://github.com/yekyawhan)**
-<sub>Enterprise Wazuh Active Response framework —
-USB control, registry monitoring, Sysmon integration,
-and automated response actions.</sub>
-<br/><sub>`Python` `Wazuh` `Active Response`</sub>
+**🛡️ [wazuh](https://github.com/yekyawhan/wazuh)**
+<sub>Wazuh detection content — custom YARA rules and
+rule/decoder sets.</sub>
+<br/><sub>`YARA` `Detection Engineering`</sub>
 
-**⚙️ [Infrastructure Automation](https://github.com/yekyawhan)**
-<sub>Engineering tools for Proxmox VE, Docker, pfSense,
-OpenVPN, Nginx Proxy Manager, and Linux systems.</sub>
-<br/><sub>`Shell` `IaC` `DevSecOps`</sub>
+**📊 [abuseip](https://github.com/yekyawhan/abuseip)**
+<sub>Abuse-IP dashboard for triaging reported source addresses.</sub>
+<br/><sub>`HTML` `Threat Intel` `Dashboard`</sub>
+
+**📓 [home](https://github.com/yekyawhan/home)**
+<sub>Personal knowledge base, published at
+[y3kh.vercel.app](https://y3kh.vercel.app/).</sub>
+<br/><sub>`SCSS` `Documentation`</sub>
 
   </td>
   </tr>
 </table>
+
+> Private work — autonomous AI agent platforms, Wazuh Active Response
+> frameworks and endpoint security tooling — is not public here.
 
 ---
 
