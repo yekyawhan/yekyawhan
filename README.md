@@ -35,14 +35,14 @@ pipelines, and AI agents that operate the platform on their own.
 ## ☁️ What I Build & Sell
 
 **[Y3KH Cloud](https://y3kh.site)** is my hosting and cloud business — a full
-billing + provisioning platform (Panelica) running on my own Proxmox VE
+billing and provisioning control plane I built and run on my own Proxmox VE
 cluster. An order provisions a real, isolated machine in minutes; nothing is
 oversold and nothing is shared.
 
 ```yaml
 # https://y3kh.site/client/store  ·  current pricing lives there
 company:        Y3KH Cloud  (y3kh.site)
-platform:       Panelica — billing, provisioning, client dashboard
+control_plane:  in-house billing, provisioning, client dashboard
 web_hosting:    NVMe + Nginx/PHP-FPM, Cgroups v2 limits     from $1.99/mo
 wordpress:      managed WordPress stack                     from $3.99/mo
 cloud_vps:      KVM, full root, dedicated CPU + RAM         from $2.50/mo
@@ -89,7 +89,7 @@ domains:        .com .net .org .co .io + free SSL           from $6.99/yr
 ---
 
 <p align="center">
-  <img src="./y3kh-isolation.svg" alt="How an order becomes an isolated machine — ORDER → PANELICA → PROXMOX → ISOLATION" width="100%">
+  <img src="./y3kh-isolation.svg" alt="How an order becomes an isolated machine — ORDER → PROVISIONER → PROXMOX → ISOLATION" width="100%">
 </p>
 
 ---
@@ -99,7 +99,7 @@ domains:        .com .net .org .co .io + free SSL           from $6.99/yr
 ```yaml
 business:
   - Y3KH Cloud — hosting, cloud VPS, AI stacks
-  - Panelica platform engineering
+  - Control-plane engineering — billing, provisioning, dashboards
 
 engineering:
   - SOC Automation & Active Response Workflows
@@ -157,8 +157,8 @@ rule/decoder sets.</sub>
   </tr>
 </table>
 
-> The Panelica panel and the Wazuh Active Response framework are
-> commercial work and stay private.
+> The Y3KH Cloud control plane and the Wazuh Active Response framework
+> are commercial work and stay private.
 
 ---
 
@@ -171,7 +171,7 @@ rule/decoder sets.</sub>
   "compute": "Proxmox VE cluster, KVM + LXC",
   "storage": "ZFS + Ceph, enterprise NVMe",
   "network": "SDN VXLAN overlay, per-tenant VLAN + /29",
-  "provisioning": "Panelica — order to booting VM, zero touch",
+  "provisioning": "in-house control plane — order to booting VM, zero touch",
   "siem": "Wazuh XDR + Sysmon + Elastic",
   "ai": "Autonomous agent platforms",
   "monitoring": "End-to-end observability stack"

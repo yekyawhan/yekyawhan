@@ -31,7 +31,7 @@
   <rect x="340" y="104" width="240" height="114" rx="10" fill="#0f172a" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.2"/>
   <rect x="340" y="104" width="3" height="114" rx="1.5" fill="#38BDF8" opacity="0.75"/>
   <text x="358" y="138" font-family="Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#38BDF8" opacity="0.85" letter-spacing="2">02</text>
-  <text x="358" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">PANELICA</text>
+  <text x="358" y="176" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#E6EDF6" letter-spacing="0.5">PROVISIONER</text>
   <text x="358" y="203" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">provisioning API</text>
   <path d="M588 161.0 H612" stroke="#334155" stroke-width="2" stroke-linecap="round"/>
   <path d="M606 156.0 L614 161.0 L606 166.0" fill="none" stroke="#475569" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -53,6 +53,6 @@
 <text x="104" y="291" font-family="Helvetica,Arial,sans-serif" font-size="24" font-weight="700" fill="#E6EDF6">Customers cannot reach each other</text>
 <text x="104" y="324" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#8B9CB3">Every service gets its own VLAN (1000 + id) and its own /29 subnet — nftables drops tenant → tenant at the kernel.</text>
 
-<text x="60" y="388" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5B6B82" letter-spacing="1.5">PANELICA  ·  PROXMOX VE  ·  SDN VXLAN  ·  NFTABLES</text>
+<text x="60" y="388" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5B6B82" letter-spacing="1.5">Y3KH CONTROL PLANE  ·  PROXMOX VE  ·  SDN VXLAN  ·  NFTABLES</text>
 <text x="1140" y="388" text-anchor="end" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5B6B82" letter-spacing="1.5">Y3KH CLOUD</text>
 </svg>
