@@ -8,7 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://y3kh.site"><img src="https://img.shields.io/badge/Y3KH%20Cloud-y3kh.site-00E5FF?style=flat&labelColor=0d1117" alt="Y3KH Cloud"/></a>&nbsp;
+  <a href="https://y3kh.site"><img src="https://img.shields.io/badge/Y3KH%20Cloud-y3kh.site-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Y3KH Cloud"/></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/yekyawhan?tab=followers"><img src="https://img.shields.io/github/followers/yekyawhan?label=Followers&style=flat&logo=github&color=1e293b&labelColor=0d1117" alt="Followers"/></a>&nbsp;
   <a href="mailto:support@y3kh.site"><img src="https://img.shields.io/badge/Support-support%40y3kh.site-7C3AED?style=flat&labelColor=0d1117" alt="Support"/></a>&nbsp;
   <img src="https://komarev.com/ghpvc/?username=yekyawhan&label=Profile%20Views&color=00E5FF&style=flat" alt="Profile Views"/>
@@ -21,98 +24,13 @@ $ whoami
 ───────────────────────────────────────────────
   Ye Kyaw Han (Y3KH)
   Infrastructure Security Engineer
-  Founder — Y3KH Cloud
   Security Automation · Detection Engineering · AI Systems
 ───────────────────────────────────────────────
 ```
 
-I build and sell the infrastructure I would want to use myself: hosting and
-cloud VPS with real kernel-level isolation, automated SOC and detection
-pipelines, and AI agents that operate the platform on their own.
-
----
-
-## ☁️ What I Build & Sell
-
-**[Y3KH Cloud](https://y3kh.site)** is my hosting and cloud business — a full
-billing and provisioning control plane I built and run on my own Proxmox VE
-cluster. An order provisions a real, isolated machine in minutes; nothing is
-oversold and nothing is shared.
-
-```yaml
-# https://y3kh.site/client/store  ·  current pricing lives there
-company:        Y3KH Cloud  (y3kh.site)
-control_plane:  in-house billing, provisioning, client dashboard
-web_hosting:    NVMe + Nginx/PHP-FPM, Cgroups v2 limits     from $1.99/mo
-wordpress:      managed WordPress stack                     from $3.99/mo
-cloud_vps:      KVM, full root, dedicated CPU + RAM         from $2.50/mo
-n8n_hosting:    managed n8n automation                      from $4.99/mo
-agentic_ai:     AI agent hosting                            from $7.99/mo
-ai_llm_stack:   self-hosted LLM serving                     from $9.99/mo
-domains:        .com .net .org .co .io + free SSL           from $6.99/yr
-```
-
-**Why customers move to it**
-
-- **Per-customer isolation, not a shared bucket** — every service gets its own
-  VLAN (`1000 + service_id`) and its own `/29` subnet, with `nftables` rules
-  that drop customer-to-customer traffic at the kernel. No ARP spoofing, no
-  neighbour scanning, no noisy-tenant neighbours.
-- **Dedicated resources, enforced** — CPU, memory and I/O capped with Linux
-  Cgroups v2, so you get the capacity you paid for.
-- **NVMe everywhere** — no spinning disks in the storage path.
-- **Free SSL, free migration, 30-day money-back** — moves from cPanel, Plesk or
-  DirectAdmin are handled end to end.
-- **Bilingual support** — Burmese and English, from the person who builds it.
-
-<table>
-  <tr>
-    <td align="center" width="50%">
-
-**Need a server, a site, or an AI stack running?**
-
-<a href="https://y3kh.site/client/store"><img src="https://img.shields.io/badge/Order%20now-y3kh.site%2Fclient%2Fstore-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Order now"/></a>
-
-  </td>
-    <td align="center" width="50%">
-
-**Want a security or automation build?**
-
-<a href="mailto:support@y3kh.site"><img src="https://img.shields.io/badge/Talk%20to%20me-support%40y3kh.site-7C3AED?style=for-the-badge&labelColor=0d1117" alt="Contact"/></a>
-
-  </td>
-  </tr>
-</table>
-
-<sub>Also available: **[SOC Automation Template Pack](https://soc-templates.vercel.app)** — production-ready n8n workflows for Wazuh alerting, triage and response.</sub>
-
----
-
-<p align="center">
-  <img src="./y3kh-isolation.svg" alt="How an order becomes an isolated machine — ORDER → PROVISIONER → PROXMOX → ISOLATION" width="100%">
-</p>
-
----
-
-### `> cat active_focus.yml`
-
-```yaml
-business:
-  - Y3KH Cloud — hosting, cloud VPS, AI stacks
-  - Control-plane engineering — billing, provisioning, dashboards
-
-engineering:
-  - SOC Automation & Active Response Workflows
-  - Detection Engineering & Threat Monitoring
-  - AI-Powered Infrastructure Agents
-  - Endpoint Security Engineering
-
-infrastructure:
-  - Proxmox VE Clusters & Virtualization
-  - Docker Swarm Orchestration
-  - Wazuh SIEM/XDR Operations
-  - VPN & Network Security
-```
+I build and run infrastructure that has to defend itself: a multi-tenant cloud
+with real kernel-level isolation, automated SOC and detection pipelines, and AI
+agents that operate the platform on their own.
 
 ---
 
@@ -157,25 +75,29 @@ rule/decoder sets.</sub>
   </tr>
 </table>
 
-> The Y3KH Cloud control plane and the Wazuh Active Response framework
-> are commercial work and stay private.
+> Commercial work — the Y3KH Cloud control plane and the Wazuh Active Response
+> framework — stays private.
 
 ---
 
-### `> cat lab_specs.json`
+### `> cat active_focus.yml`
 
-```json
-{
-  "name": "Y3KH Cloud — production estate",
-  "purpose": "Hosting business + security automation R&D",
-  "compute": "Proxmox VE cluster, KVM + LXC",
-  "storage": "ZFS + Ceph, enterprise NVMe",
-  "network": "SDN VXLAN overlay, per-tenant VLAN + /29",
-  "provisioning": "in-house control plane — order to booting VM, zero touch",
-  "siem": "Wazuh XDR + Sysmon + Elastic",
-  "ai": "Autonomous agent platforms",
-  "monitoring": "End-to-end observability stack"
-}
+```yaml
+engineering:
+  - SOC Automation & Active Response Workflows
+  - Detection Engineering & Threat Monitoring
+  - AI-Powered Infrastructure Agents
+  - Endpoint Security Engineering
+
+infrastructure:
+  - Proxmox VE Clusters & Virtualization
+  - Docker Swarm Orchestration
+  - Wazuh SIEM/XDR Operations
+  - Multi-Tenant Network Isolation
+
+control_plane:
+  - In-house billing, provisioning, client dashboard
+  - Order → isolated VM, zero touch
 ```
 
 ---
@@ -218,6 +140,48 @@ rule/decoder sets.</sub>
 
 ---
 
+### `> cat lab_specs.json`
+
+```json
+{
+  "name": "Y3KH Cloud — production estate",
+  "compute": "Proxmox VE cluster, KVM + LXC",
+  "storage": "ZFS + Ceph, enterprise NVMe",
+  "network": "SDN VXLAN overlay, per-tenant VLAN + /29",
+  "provisioning": "in-house control plane — order to booting VM, zero touch",
+  "siem": "Wazuh XDR + Sysmon + Elastic",
+  "ai": "Autonomous agent platforms",
+  "monitoring": "End-to-end observability stack"
+}
+```
+
+---
+
+<p align="center">
+  <img src="./y3kh-isolation.svg" alt="How an order becomes an isolated machine — ORDER → PROVISIONER → PROXMOX → ISOLATION" width="100%">
+</p>
+
+---
+
+## ☁️ Work With Me
+
+**[Y3KH Cloud](https://y3kh.site)** is the part of this that pays for itself —
+hosting and cloud VPS on my own Proxmox VE cluster, built so no two tenants
+share a broadcast domain.
+
+- **Isolation you can check** — own VLAN and `/29` per service, `nftables` drops
+  tenant-to-tenant traffic at the kernel, CPU/RAM/IO capped with Cgroups v2.
+- **Migration handled** — free moves from cPanel, Plesk or DirectAdmin, free SSL,
+  30-day money-back, support in Burmese and English.
+
+<p align="center">
+  <a href="https://y3kh.site/client/store"><img src="https://img.shields.io/badge/Order%20now-y3kh.site%2Fclient%2Fstore-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Order now"/></a>
+</p>
+
+<sub>Also available: **[SOC Automation Template Pack](https://soc-templates.vercel.app)** — production-ready n8n workflows for Wazuh alerting, triage and response.</sub>
+
+---
+
 ### `> cat philosophy.md`
 
 > **Build reliable systems. Automate repetitive work.**
@@ -232,7 +196,6 @@ rule/decoder sets.</sub>
 ```
 website   https://y3kh.site
 support   support@y3kh.site
-billing   info@y3kh.site
 console   https://y3kh.site/client/login
 ```
 
