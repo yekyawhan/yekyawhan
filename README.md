@@ -147,22 +147,6 @@ rule/decoder sets.</sub>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=yekyawhan&theme=tokyonight&hide_border=true&background=0D1117&ring=00E5FF&fire=7C3AED&currStreakLabel=00E5FF" alt="Streak Stats"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yekyawhan&theme=tokyo-night&bg_color=0D1117&color=94A3B8&line=00E5FF&point=7C3AED&area_color=00E5FF&area=true&hide_border=true" alt="Activity Graph"/>
-</p>
-
----
-
-<p align="center">
-
-**🐍 Contribution Snake**
-
-<picture>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/yekyawhan/yekyawhan/output/github-contribution-grid-snake.svg"/>
-</picture>
-
-</p>
-
 ---
 
 ### `> cat philosophy.md`
