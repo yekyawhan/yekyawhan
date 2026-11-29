@@ -1,16 +1,17 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
 <!--                    Y3KH · GitHub Profile                  -->
-<!--         Infrastructure Security · AI · Automation         -->
+<!--         Cloud Infrastructure · Security · AI              -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="./y3kh-banner.svg" alt="Y3KH Banner" width="100%">
+  <img src="./y3kh-banner.svg" alt="Y3KH — Cloud Infrastructure" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/yekyawhan"><img src="https://komarev.com/ghpvc/?username=yekyawhan&label=Profile%20Views&color=00E5FF&style=flat" alt="Profile Views"/></a>&nbsp;
+  <a href="https://y3kh.site"><img src="https://img.shields.io/badge/Y3KH%20Cloud-y3kh.site-00E5FF?style=flat&labelColor=0d1117" alt="Y3KH Cloud"/></a>&nbsp;
   <a href="https://github.com/yekyawhan?tab=followers"><img src="https://img.shields.io/github/followers/yekyawhan?label=Followers&style=flat&logo=github&color=1e293b&labelColor=0d1117" alt="Followers"/></a>&nbsp;
-  <img src="https://img.shields.io/badge/Focus-Security%20%26%20AI-00E5FF?style=flat&labelColor=0d1117" alt="Focus"/>
+  <a href="mailto:support@y3kh.site"><img src="https://img.shields.io/badge/Support-support%40y3kh.site-7C3AED?style=flat&labelColor=0d1117" alt="Support"/></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=yekyawhan&label=Profile%20Views&color=00E5FF&style=flat" alt="Profile Views"/>
 </p>
 
 ---
@@ -20,20 +21,81 @@ $ whoami
 ───────────────────────────────────────────────
   Ye Kyaw Han (Y3KH)
   Infrastructure Security Engineer
+  Founder — Y3KH Cloud
   Security Automation · Detection Engineering · AI Systems
 ───────────────────────────────────────────────
 ```
 
-Security engineer building production systems that defend themselves.
-I design detection pipelines, automate SOC workflows, and build AI agents
-that manage infrastructure autonomously.
+I build and sell the infrastructure I would want to use myself: hosting and
+cloud VPS with real kernel-level isolation, automated SOC and detection
+pipelines, and AI agents that operate the platform on their own.
+
+---
+
+## ☁️ What I Build & Sell
+
+**[Y3KH Cloud](https://y3kh.site)** is my hosting and cloud business — a full
+billing + provisioning platform (Panelica) running on my own Proxmox VE
+cluster. An order provisions a real, isolated machine in minutes; nothing is
+oversold and nothing is shared.
+
+```yaml
+# https://y3kh.site/client/store  ·  current pricing lives there
+company:        Y3KH Cloud  (y3kh.site)
+platform:       Panelica — billing, provisioning, client dashboard
+web_hosting:    NVMe + Nginx/PHP-FPM, Cgroups v2 limits     from $1.99/mo
+wordpress:      managed WordPress stack                     from $3.99/mo
+cloud_vps:      KVM, full root, dedicated CPU + RAM         from $2.50/mo
+n8n_hosting:    managed n8n automation                      from $4.99/mo
+agentic_ai:     AI agent hosting                            from $7.99/mo
+ai_llm_stack:   self-hosted LLM serving                     from $9.99/mo
+domains:        .com .net .org .co .io + free SSL           from $6.99/yr
+```
+
+**Why customers move to it**
+
+- **Per-customer isolation, not a shared bucket** — every service gets its own
+  VLAN (`1000 + service_id`) and its own `/29` subnet, with `nftables` rules
+  that drop customer-to-customer traffic at the kernel. No ARP spoofing, no
+  neighbour scanning, no noisy-tenant neighbours.
+- **Dedicated resources, enforced** — CPU, memory and I/O capped with Linux
+  Cgroups v2, so you get the capacity you paid for.
+- **NVMe everywhere** — no spinning disks in the storage path.
+- **Free SSL, free migration, 30-day money-back** — moves from cPanel, Plesk or
+  DirectAdmin are handled end to end.
+- **Bilingual support** — Burmese and English, from the person who builds it.
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+
+**Need a server, a site, or an AI stack running?**
+
+<a href="https://y3kh.site/client/store"><img src="https://img.shields.io/badge/Order%20now-y3kh.site%2Fclient%2Fstore-00E5FF?style=for-the-badge&labelColor=0d1117" alt="Order now"/></a>
+
+  </td>
+    <td align="center" width="50%">
+
+**Want a security or automation build?**
+
+<a href="mailto:support@y3kh.site"><img src="https://img.shields.io/badge/Talk%20to%20me-support%40y3kh.site-7C3AED?style=for-the-badge&labelColor=0d1117" alt="Contact"/></a>
+
+  </td>
+  </tr>
+</table>
+
+<sub>Also available: **[SOC Automation Template Pack](https://soc-templates.vercel.app)** — production-ready n8n workflows for Wazuh alerting, triage and response.</sub>
 
 ---
 
 ### `> cat active_focus.yml`
 
 ```yaml
-core:
+business:
+  - Y3KH Cloud — hosting, cloud VPS, AI stacks
+  - Panelica platform engineering
+
+engineering:
   - SOC Automation & Active Response Workflows
   - Detection Engineering & Threat Monitoring
   - AI-Powered Infrastructure Agents
@@ -89,8 +151,8 @@ rule/decoder sets.</sub>
   </tr>
 </table>
 
-> Private work — autonomous AI agent platforms, Wazuh Active Response
-> frameworks and endpoint security tooling — is not public here.
+> The Panelica panel and the Wazuh Active Response framework are
+> commercial work and stay private.
 
 ---
 
@@ -98,13 +160,14 @@ rule/decoder sets.</sub>
 
 ```json
 {
-  "name": "Y3KH Enterprise Lab",
-  "purpose": "Security automation R&D",
-  "compute": "Proxmox VE Cluster + Ceph Storage",
-  "containers": "Docker Swarm Ecosystem",
+  "name": "Y3KH Cloud — production estate",
+  "purpose": "Hosting business + security automation R&D",
+  "compute": "Proxmox VE cluster, KVM + LXC",
+  "storage": "ZFS + Ceph, enterprise NVMe",
+  "network": "SDN VXLAN overlay, per-tenant VLAN + /29",
+  "provisioning": "Panelica — order to booting VM, zero touch",
   "siem": "Wazuh XDR + Sysmon + Elastic",
-  "network": "pfSense Firewall + VPN Infrastructure",
-  "ai": "Autonomous Agent Platforms",
+  "ai": "Autonomous agent platforms",
   "monitoring": "End-to-end observability stack"
 }
 ```
@@ -117,11 +180,11 @@ rule/decoder sets.</sub>
 
 **Development**
 
-<img src="https://skillicons.dev/icons?i=python,bash,powershell,nodejs&theme=dark" alt="Dev"/>
+<img src="https://skillicons.dev/icons?i=python,bash,powershell,php,laravel,nodejs&theme=dark" alt="Dev"/>
 
 **Infrastructure**
 
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,nginx,postgres&theme=dark" alt="Infra"/>
+<img src="https://skillicons.dev/icons?i=linux,docker,git,github,nginx,postgres,mysql,redis&theme=dark" alt="Infra"/>
 
 </p>
 
@@ -129,7 +192,7 @@ rule/decoder sets.</sub>
 
 <p align="center">
 
-`Wazuh` `Sysmon` `Elastic Stack` `Suricata` `Active Response` `YARA` `SOC Automation`
+`Wazuh` `Sysmon` `Elastic Stack` `Suricata` `YARA` `nftables` `Active Response` `SOC Automation`
 
 </p>
 
@@ -155,6 +218,17 @@ rule/decoder sets.</sub>
 > **Secure everything by design. Continuously improve.**
 >
 > *Reduce chaos. Increase execution. Remove everything unnecessary.*
+
+---
+
+### `> cat contact.txt`
+
+```
+website   https://y3kh.site
+support   support@y3kh.site
+billing   info@y3kh.site
+console   https://y3kh.site/client/login
+```
 
 ---
 
